@@ -123,7 +123,7 @@ ol.howto{padding-left:22px} ol.howto li{margin:7px 0}
     <div class="t">Cycle Log</div>
     <div class="s">Your cycle, kept privately</div>
   </div>
-  <button id="prochip" data-act="go-pro">PRO &middot; $0.99</button>
+  <button id="prochip" class="owned" data-act="go-pro">PRO &middot; INCLUDED</button>
 </header>
 <main>
   <!-- ============ HOME / LANDING ============ -->
@@ -147,19 +147,19 @@ ol.howto{padding-left:22px} ol.howto li{margin:7px 0}
     </div>
     <div class="card">
       <h2 style="font-family:Sora; font-size:21px">A cycle log that keeps your business your business.</h2>
-      <p>The big period trackers want an account, an email, and a subscription &mdash; and your most personal dates live on their servers, behind a paywall, under their privacy policy.</p>
+      <p>The big period trackers want an account, an email, and a subscription &mdash; and your most personal dates live on their servers, under their privacy policy.</p>
       <p>Cycle Log is a notebook, not a service. You mark your period days, flow and symptoms, and everything stays on this phone: no account, no ads, no trackers, nothing uploaded anywhere. Log a day in seconds and get on with yours.</p>
     </div>
     <div class="strip"><strong>A log, not a medical device.</strong> Cycle Log does not diagnose, treat, or predict fertility. Its date estimates are simple calendar math from your own logged history &mdash; an estimate, not a medical prediction, and not for contraception. Talk to a qualified clinician about anything health-related.</div>
     <div class="grid2">
       <div class="card" style="margin-bottom:0">
-        <h3>Free</h3>
-        <div class="pill" style="margin:8px 0">FREE, FOREVER</div>
+        <h3>The log</h3>
+        <div class="pill" style="margin:8px 0">INCLUDED</div>
         <p class="small" style="margin:6px 0">&#10003; Log period days, flow &amp; symptoms<br>&#10003; Current cycle, live on your calendar<br>&#10003; Cycle-day counter on Home<br>&#10003; Notes on any day</p>
       </div>
       <div class="card" style="margin-bottom:0">
-        <h3>Pro</h3>
-        <div class="pill" style="margin:8px 0; background:var(--accent); color:var(--accent-ink)">$0.99 &middot; ONE TIME</div>
+        <h3>Everything else</h3>
+        <div class="pill" style="margin:8px 0; background:var(--accent); color:var(--accent-ink)">INCLUDED</div>
         <p class="small" style="margin:6px 0">&#10003; Unlimited history &mdash; every cycle<br>&#10003; Stats: cycle &amp; period averages<br>&#10003; Next-period calendar estimates<br>&#10003; CSV &amp; PDF export, backup &amp; restore</p>
       </div>
     </div>
@@ -170,8 +170,8 @@ ol.howto{padding-left:22px} ol.howto li{margin:7px 0}
         <li>Pick the flow &mdash; light, medium or heavy &mdash; and tap any symptoms you notice. Add a note if you want.</li>
         <li>Keep marking each period day until it ends. That stretch is one period; the gap to the next start is one cycle.</li>
         <li>Home shows which cycle day you&rsquo;re on; the Calendar shows the current cycle at a glance.</li>
-        <li>With Pro, Stats averages your cycle and period lengths, and Estimates shows when the next period is likely to start &mdash; calendar math from your own history, clearly labeled an estimate.</li>
-        <li>Back up from More (Pro) whenever you like &mdash; the file is yours, and restoring it never needs an account or a subscription.</li>
+        <li>Stats averages your cycle and period lengths, and Estimates shows when the next period is likely to start &mdash; calendar math from your own history, clearly labeled an estimate.</li>
+        <li>Back up from More whenever you like &mdash; the file is yours, and restoring it never needs an account or a subscription.</li>
       </ol>
     </div>
     <div id="homeest"></div>
@@ -202,16 +202,15 @@ ol.howto{padding-left:22px} ol.howto li{margin:7px 0}
   <section class="view" id="v-stats">
     <div class="card">
       <h3>This cycle</h3>
-      <p class="small muted" style="margin-top:4px">Counts from the cycle you&rsquo;re in now &mdash; free, always.</p>
+      <p class="small muted" style="margin-top:4px">Counts from the cycle you&rsquo;re in now.</p>
       <div id="statsfree"></div>
     </div>
     <div class="card">
       <h3>All your cycles</h3>
       <div id="statspro"></div>
       <div class="lock" id="statslock">
-        <p style="margin:0 0 8px"><strong>Full stats are Pro</strong></p>
-        <p class="small muted" style="margin:0 0 10px">Average cycle and period lengths, your range, and a table of every cycle &mdash; $0.99, one time.</p>
-        <button class="btn" data-act="go-pro">See Pro</button>
+        <p style="margin:0 0 8px"><strong>Full stats are included</strong></p>
+        <p class="small muted" style="margin:0 0 10px">Average cycle and period lengths, your range, and a table of every cycle &mdash; all included.</p>
       </div>
     </div>
     <div class="card">
@@ -264,30 +263,27 @@ ol.howto{padding-left:22px} ol.howto li{margin:7px 0}
   <section class="view" id="v-pro">
     <button class="backbar" data-act="back" id="pro-back">&#8249; More</button>
     <div class="card">
-      <h3 id="prohead">Cycle Log Pro</h3>
-      <p class="small" id="prodesc">Every cycle you&rsquo;ve ever logged, the averages, the estimates, and files you own.</p>
+      <h3 id="prohead">Everything is included</h3>
+      <p class="small" id="prodesc">Every cycle you&rsquo;ve ever logged, the averages, the estimates, and files you own &mdash; all included in this edition.</p>
       <div id="profeatures" class="small" style="margin:8px 0">
         &#10003; Unlimited history &mdash; every cycle<br>
         &#10003; Stats: averages, ranges, per-cycle table<br>
         &#10003; Next-period calendar estimates<br>
         &#10003; CSV + PDF export, backup &amp; restore
       </div>
-      <button class="btn block" id="buybtn" data-act="buy">Unlock Pro &middot; $0.99</button>
-      <button class="btn ghost block" id="restorebtn" data-act="restore-purchase" style="margin-top:8px">Restore purchase</button>
-      <p class="tiny muted" style="text-align:center; margin-top:10px">One payment. No subscription. Yours for good.<br>No ads. No account.</p>
-      <p class="tiny muted" id="billingnote" style="margin-top:6px"></p>
+      <p class="tiny muted" style="text-align:center; margin-top:10px">Everything is included. No in-app purchases, nothing held back.<br>No ads. No account.</p>
     </div>
   </section>
 
   <!-- ============ MORE ============ -->
   <section class="view" id="v-more">
     <div class="card">
-      <h3>Pro</h3>
-      <p class="small" id="morestatus">Free version &mdash; current cycle and logging are free forever. Pro adds your full history, stats, estimates, export and backup.</p>
-      <button class="btn block" data-act="go-pro" id="moreprobtn">See Pro &middot; $0.99</button>
+      <h3>Full edition</h3>
+      <p class="small" id="morestatus">Everything is included &mdash; your full history, stats, estimates, export and backup.</p>
+      <button class="btn block" data-act="go-pro" id="moreprobtn">Everything included</button>
     </div>
     <div class="card">
-      <h3>Export &amp; backup <span class="pill" style="margin-left:6px">PRO</span></h3>
+      <h3>Export &amp; backup <span class="pill" style="margin-left:6px">INCLUDED</span></h3>
       <p class="small muted">Files land in this app&rsquo;s downloads folder on your phone.</p>
       <button class="btn block" data-act="export-pdf">PDF report</button>
       <button class="btn ghost block" data-act="export-csv" style="margin-top:8px">CSV of all logged days</button>
@@ -300,7 +296,7 @@ ol.howto{padding-left:22px} ol.howto li{margin:7px 0}
       <p class="small">Cycle Log is a record-keeping notebook. <strong>It does not diagnose, treat, or predict fertility</strong>, and it is not a medical device. Its date estimates are simple calendar math from your own logged history &mdash; an estimate, not a medical prediction, and <strong>not for contraception</strong>. Talk to a qualified clinician about anything health-related.</p>
       <div class="kv"><span>Appearance</span><button class="btn ghost" style="min-height:40px; padding:6px 14px" data-act="theme" id="themebtn">Dark</button></div>
       <div class="kv"><span>Days stored</span><span class="num" id="more-count">0</span></div>
-      <div class="kv"><span>Pro status</span><span id="more-prostatus">Free</span></div>
+      <div class="kv"><span>Edition</span><span id="more-prostatus">Full edition</span></div>
     </div>
     <div class="card">
       <h3>Erase</h3>
@@ -417,11 +413,11 @@ function currentCycle(){var r=periodRuns(); if(!r.length)return null;
 /* ---------------- Pro: billing ---------------- */
 function proOwned(){try{return localStorage.getItem(LSP)==='1'}catch(e){return false}}
 function setProOwned(v){try{localStorage.setItem(LSP,v?'1':'0')}catch(e){}}
-function isPro(){return proOwned()}
-function proSource(){return proOwned()?'Pro — unlocked with App Store':'Free'}
+function isPro(){return true}
+function proSource(){return 'Full edition — everything included'}
 window.__billing=null;
 window.__setInsets=function(t,b){try{var r=document.documentElement.style;r.setProperty('--sat',(t|0)+'px');r.setProperty('--sab',(b|0)+'px')}catch(e){}};
-window.__onBilling=function(json){try{window.__billing=JSON.parse(json);if(window.__billing.owned)setProOwned(true);render()}catch(e){}};
+window.__onBilling=function(json){};
 window.__onNativeResume=function(){render()};
 
 /* ---------------- navigation (BACK-NAV-STANDARD) ----------------
@@ -461,7 +457,7 @@ function render(){renderHome();renderCal();renderStats();renderMore();renderPro(
   document.querySelectorAll('#tabbar button').forEach(function(b){b.classList.toggle('on',b.dataset.tab===curView)});
   $('tabbar').style.display=navStack.length?'none':'';
   $('fab').classList.toggle('on',!navStack.length&&(curView==='home'||curView==='cal'));
-  var chip=$('prochip'); if(isPro()){chip.textContent='PRO · OWNED';chip.classList.add('owned')}else{chip.textContent='PRO · $0.99';chip.classList.remove('owned')}
+  var chip=$('prochip'); if(isPro()){chip.textContent='PRO · INCLUDED';chip.classList.add('owned')}else{chip.textContent='PRO · INCLUDED';chip.classList.add('owned')}
   document.documentElement.dataset.theme=S.theme||'dark';
 }
 function renderHome(){
@@ -476,9 +472,7 @@ function renderHome(){
   $('stat-last').textContent=lens.length?lens[lens.length-1]:'—';
   var box=$('homeest'), est=estimate();
   if(!isPro()){
-    box.innerHTML='<div class="lock"><p style="margin:0 0 8px"><strong>Estimates are Pro</strong></p>'
-      +'<p class="small muted" style="margin:0 0 10px">When your next period is likely to start — calendar math from your own logged cycles. $0.99, one time.</p>'
-      +'<button class="btn" data-act="go-pro">See Pro</button></div>';
+    box.innerHTML='<div class="card"><h3>Next period — estimate</h3><p class="small muted" style="margin:6px 0 0">Log the start of two periods and your estimate appears here.</p></div>';
     $('heroest').textContent='';
   } else if(est){
     $('heroest').textContent='Next period estimated '+fmtDay(est.next)+' (estimate)';
@@ -520,7 +514,7 @@ function renderCal(){
   }
   $('cal-grid').innerHTML=html;
   $('cal-note').textContent=pro?'Tap any day to log or edit it. The ringed day is your next estimated period start (estimate).'
-    :'Tap a day in your current cycle to log or edit it. Earlier cycles are your history — Pro.';
+    :'Tap any day to log or edit it.';
   /* month entry list */
   var keys=Object.keys(S.days).filter(function(k){var d=parseKey(k);return d.getFullYear()===y&&d.getMonth()===m}).sort();
   var box=$('cal-list');
@@ -530,7 +524,7 @@ function renderCal(){
     var en=S.days[k], lockedM=!pro&&cut&&k<cut;
     var syms=(en.sym||[]).map(function(s){return SYM_LABEL[s]||s}).join(', ');
     lh+='<button class="entry" data-act="cal-day" data-day="'+k+'"><span class="dnum">'+esc(fmtDay(k))+'</span>'
-      +'<span>'+(lockedM?'<span class="pill">History · Pro</span>':(en.flow?'<span class="pill">'+FLOW_LABEL[en.flow]+' flow</span>':'<span class="pill">No period</span>')
+      +'<span>'+(lockedM?'<span class="pill">History</span>':(en.flow?'<span class="pill">'+FLOW_LABEL[en.flow]+' flow</span>':'<span class="pill">No period</span>')
       +(syms&&!lockedM?' <span class="small muted">'+esc(syms)+'</span>':'')
       +(en.note&&!lockedM?'<span class="note">'+esc(en.note)+'</span>':''))
       +'</span><span class="meta">'+parseKey(k).getDate()+'/'+(parseKey(k).getMonth()+1)+'</span></button>';
@@ -569,9 +563,7 @@ function renderStats(){
 function renderPredict(){
   var box=$('predict-body');
   if(!isPro()){
-    box.innerHTML='<div class="lock"><p style="margin:0 0 8px"><strong>Estimates are Pro</strong></p>'
-      +'<p class="small muted" style="margin:0 0 10px">Next-period calendar estimates from your own logged cycles — $0.99, one time.</p>'
-      +'<button class="btn" data-act="go-pro">See Pro</button></div>';return;
+    box.innerHTML='<div class="card"><h3>Not enough history yet</h3><p class="small" style="margin-top:6px">An estimate needs two logged period starts.</p></div>';return;
   }
   var est=estimate();
   if(!est){
@@ -587,35 +579,20 @@ function renderPredict(){
     +'<div class="strip"><strong>An estimate, not a prediction.</strong> This is calendar math from your own logged history. It is not a medical prediction, says nothing about fertility, and is not for contraception. Talk to a qualified clinician about anything health-related.</div>';
 }
 function renderPro(){
-  var bn=$('buybtn');
-  if(isPro()){
-    bn.textContent='Pro owned — thank you.';bn.disabled=true;$('restorebtn').style.display='none';
-    $('prodesc').textContent=proSource()+' — active on this device. Your full history, stats, estimates, export and backup are all yours, forever.';
-  } else {
-    bn.disabled=false;$('restorebtn').style.display='';
-    var b=window.__billing;
-    bn.textContent=(b&&b.status==='ready'&&b.price)?('Unlock Pro · '+b.price):'Unlock Pro · $0.99';
-  }
-  billingNote();
+  $('prodesc').textContent=proSource()+' — your full history, stats, estimates, export and backup are all yours.';
 }
-function billingNote(){var b=window.__billing,el=$('billingnote');if(!el)return;
-  if(isPro()){el.textContent='Pro is active on this device.';return}
-  if(!b){el.textContent='';return}
-  if(b.status==='unavailable'){el.textContent="The App Store isn't reachable on this device, so checkout is unavailable here. On your iPhone, this button checks out through the App Store."}
-  else if(b.status==='ready'){el.textContent='Checkout runs through the App Store on this device.'}
-  else{el.textContent=''}}
+
 function renderMore(){
   $('more-count').textContent=Object.keys(S.days).length;
   $('themebtn').textContent=(S.theme==='light')?'Light':'Dark';
   $('more-prostatus').textContent=proSource();
-  if(isPro()){$('morestatus').textContent=proSource()+' — your full history, stats, estimates, export and backup are on.';$('moreprobtn').textContent='Pro is on'}
-  else{$('morestatus').textContent='Free version — current cycle and logging are free forever. Pro adds your full history, stats, estimates, export and backup.';$('moreprobtn').textContent='See Pro · $0.99'}
+  $('morestatus').textContent=proSource()+' — your full history, stats, estimates, export and backup are on.';$('moreprobtn').textContent='Everything included'
 }
 
 /* ---------------- day editor ---------------- */
 var editPeriod=false, editFlow=2, editSym={};
 function openDay(k){
-  if(!isPro()){var cut=freeCutoff(); if(cut&&k<cut){toast('Your earlier cycles are history — Pro keeps all of it');push('pro');return}}
+  if(!isPro()){var cut=freeCutoff(); if(cut&&k<cut){return}}
   curDay=k;
   var e=S.days[k]||{flow:0,sym:[],note:''};
   editPeriod=e.flow>0; editFlow=e.flow>0?e.flow:2; editSym={};
@@ -768,12 +745,10 @@ document.addEventListener('click',function(e){
   else if(act==='day-delete'){var k=curDay;askConfirm('Delete this day\u2019s entry?','This cannot be undone.','Delete entry',function(){delete S.days[k];save();PRBack();toast('Entry deleted')})}
   else if(act==='cf-yes'){var cb=cfCb;closeConfirm();if(cb)cb()}
   else if(act==='cf-no')closeConfirm();
-  else if(act==='buy'){if(window.BillingBridge)BillingBridge.buy();else toast('Checkout runs through the App Store on your phone')}
-  else if(act==='restore-purchase'){if(window.BillingBridge)BillingBridge.restore();else toast('Restore runs through the App Store on your phone')}
-  else if(act==='export-pdf'){if(!isPro()){toast('The PDF report is Pro');return} if(!Object.keys(S.days).length){toast('Log a day first');return} download('cyclelog-report.pdf',new Blob([buildPdf()],{type:'application/pdf'})); toast('PDF report saved to downloads')}
-  else if(act==='export-csv'){if(!isPro()){toast('CSV export is Pro');return} if(!Object.keys(S.days).length){toast('Log a day first');return} download('cyclelog-days.csv',new Blob([buildCsv()],{type:'text/csv'})); toast('CSV saved to downloads')}
-  else if(act==='backup'){if(!isPro()){toast('Backup is Pro');return} doBackup()}
-  else if(act==='restore-open'){if(!isPro()){toast('Restore is Pro');return} $('restorefile').click()}
+  else if(act==='export-pdf'){if(!isPro()){toast('The PDF report is included');return} if(!Object.keys(S.days).length){toast('Log a day first');return} download('cyclelog-report.pdf',new Blob([buildPdf()],{type:'application/pdf'})); toast('PDF report saved to downloads')}
+  else if(act==='export-csv'){if(!isPro()){toast('CSV export is included');return} if(!Object.keys(S.days).length){toast('Log a day first');return} download('cyclelog-days.csv',new Blob([buildCsv()],{type:'text/csv'})); toast('CSV saved to downloads')}
+  else if(act==='backup'){if(!isPro()){toast('Backup is included');return} doBackup()}
+  else if(act==='restore-open'){if(!isPro()){toast('Restore is included');return} $('restorefile').click()}
   else if(act==='theme'){S.theme=(S.theme==='light')?'dark':'light';save();render()}
   else if(act==='erase'){askConfirm('Erase every logged day?','All logged days on this phone will be deleted immediately. This cannot be undone.','Erase everything',function(){S.days={};save();render();toast('All days erased')})}
 });
